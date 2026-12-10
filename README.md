@@ -1,6 +1,6 @@
 # SmartBasket AI
 
-ERP local para el reabastecimiento de bodegas de Lima. Convierte las ventas del día en una **lista de pedido con semáforo** y explica el motivo de cada cantidad sugerida. Funciona sin internet ni pago mensual.
+ERP local para el reabastecimiento de bodegas. Convierte las ventas del día en una **lista de pedido con semáforo** y explica el motivo de cada cantidad sugerida. Funciona sin internet ni pago mensual.
 
 Proyecto del curso **Modelamiento de Negocio** - Big Data y Ciencia de Datos (Tecsup - 2026-II) validado con la metodología **Lean Startup**.
 
