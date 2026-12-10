@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#103d43" />
+  <title>SmartBasket AI · Bodega Santa Rosa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio" aria-label="SmartBasket AI inicio"><span class="brand-mark"><i></i><i></i><i></i></span><span>SmartBasket <b>AI</b></span></a>
+      <div class="store-name">Bodega Santa Rosa <span>·</span> Santa Anita, Lima</div>
+      <nav id="navigation" aria-label="Navegación principal">
+        <button class="nav-item active" data-view="inicio"><span class="nav-icon">⌂</span>Inicio</button>
+        <button class="nav-item" data-view="ventas"><span class="nav-icon">↥</span>Cargar ventas</button>
+        <button class="nav-item" data-view="compra"><span class="nav-icon">⇪</span>Registrar compra</button>
+        <button class="nav-item" data-view="inventario"><span class="nav-icon">⬡</span>Inventario</button>
+        <button class="nav-item" data-view="stock"><span class="nav-icon">▤</span>Stock</button>
+        <button class="nav-item" data-view="sugerencias"><span class="nav-icon">✦</span>Sugerencias de compra</button>
+        <button class="nav-item" data-view="estancada"><span class="nav-icon">◷</span>Mercadería estancada</button>
+        <button class="nav-item" data-view="pedido"><span class="nav-icon">☑</span>Lista de pedido <span class="nav-count" id="order-count">3</span></button>
+        <button class="nav-item" data-view="combos"><span class="nav-icon">⌘</span>Combos</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span>Datos guardados en este equipo <small>Prototipo · versión de demostración</small></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-badges"><span class="badge badge-demo"><span class="tiny-dot"></span>Datos simulados</span><span class="badge badge-local"><span class="tiny-dot"></span>Sin internet · todo en esta PC</span><span class="today" id="today"></span></div>
+        <div class="topbar-actions"><div class="role-switch" aria-label="Cambiar perfil"><button class="role active" data-role="rosa">Rosa · dueña</button><button class="role" data-role="diego">Diego · encargado</button></div><button id="reset-demo" class="text-button">Reiniciar demo</button></div>
+      </header>
+      <div id="view" class="content"></div>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="xlsx.mini.min.js"></script>
+  <script src="compra.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

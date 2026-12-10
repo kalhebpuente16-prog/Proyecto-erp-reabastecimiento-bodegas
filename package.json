@@ -1,0 +1,12 @@
+{
+  "name": "smartbasket-databricks-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API local para integrar SmartBasket AI con Databricks SQL Warehouse",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
