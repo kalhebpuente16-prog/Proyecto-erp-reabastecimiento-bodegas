@@ -52,7 +52,7 @@ Abre `index.html` en Chrome, Edge o Firefox. Los datos son simulados y se guarda
 | Rosa (dueña) | `1234` |
 | Diego (encargado) | `5678` |
 
-### Con historial en Databricks (opcional)
+### Con historial en Databricks
 
 `server.js` es una API en Node.js que guarda el historial de ventas en una tabla Delta de un **Databricks SQL Warehouse**.
 
