@@ -27,7 +27,7 @@ En la mayoría de bodegas el pedido se hace "a ojo", y quien ve lo que falta en 
 | Lista de pedido | Semáforo, motivo de cada cantidad y copia lista para WhatsApp |
 | Combos | Combos de dos productos para venta cruzada |
 
-Hay dos perfiles: **Rosa (dueña)**, que ve todo y aprueba el pedido, y **Diego (encargado)**, que registra ventas sin ver costos ni compras.
+Hay dos perfiles: **(dueña)**, que ve todo y aprueba el pedido, y **(encargado)**, que registra ventas sin ver costos ni compras.
 
 ### Lógica de la recomendación
 
